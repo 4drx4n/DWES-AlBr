@@ -1,0 +1,3 @@
+{"nombre":"Daniel","apellido":"Aguilar","password":"1234","telefono":888222333,"email":"drivesivila@gmail.com","sexo":"Helicóptero apache"}
+{"nombre":"Adrián","apellido":"Rives","password":"1111","telefono":666888999,"email":"adrian@example.com","sexo":"Masculino"}
+{"nombre":"Alejandro","apellido":"Brugarolas","password":"696969","telefono":555222666,"email":"brugui@campico.com","sexo":"Helicóptero apache"}
