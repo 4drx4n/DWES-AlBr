@@ -3,31 +3,37 @@
 require_once __DIR__ . "/../interfaces/IToJson.php";
 
 class User implements IToJson {
+    private ?int $id;
     private string $nombre;
-    private string $apellido;
+    private string $apellidos;
     private string $password;
     private int $telefono;
     private string $email;
+    private string $fecha_nacimiento;
     private string $sexo;
     
-    public function __construct(string $nombre,string $apellido, string $password,int $telefono,string $email, string $sexo) {
+    public function __construct(?int $id,string $nombre,string $apellidos, string $password,int $telefono,string $email,string $fecha_nacimiento, string $sexo) {
+        $this->id = $id;
         $this->nombre = $nombre;
-        $this->apellido = $apellido;
+        $this->apellidos = $apellidos;
         $this->password = $password;
         $this->telefono = $telefono;
         $this->email = $email;
+        $this->fecha_nacimiento = $fecha_nacimiento;
         $this->sexo = $sexo;
     }
 
     //Getters
 
-    
+    public function getId (){
+        return $this->id;
+    }
     public function getNombre (){
         return $this->nombre;
     }
 
-    public function getApellido(){
-        return $this->apellido;
+    public function getApellidos(){
+        return $this->apellidos;
     }
 
     public function getPassword(){
@@ -42,6 +48,10 @@ class User implements IToJson {
         return $this->email;
     }
 
+    public function getFechaNacimiento(){
+        return $this->fecha_nacimiento;
+    }
+
     public function getSexo(){
         return $this->sexo;
     }
@@ -49,41 +59,46 @@ class User implements IToJson {
 
     //Setters
 
-    public function setNombre(){
+    public function setNombre($nombre){
         $this->nombre = $nombre; 
     }
 
-    public function setApellido(){
-        $this->nombre = $apellido; 
+    public function setApellidos($apellidos){
+        $this->apellidos = $apellidos; 
     }
 
-    public function setPassword(){
-        $this->nombre = $password; 
+    public function setPassword($password){
+        $this->password = $password; 
     }
 
-    public function setTelefono(){
-        $this->nombre = $telefono; 
+    public function setTelefono($telefono){
+        $this->telefono = $telefono; 
     }
 
-    public function setEmail(){
-        $this->nombre = $email; 
+    public function setEmail($email){
+        $this->email = $email; 
     }
 
-    public function setSexo(){
-        $this->nombre = $sexo; 
+    public function setFechaNacimiento($fecha_nacimiento){
+        $this->fecha_nacimiento = $fecha_nacimiento; 
+    }
+
+    public function setSexo($sexo){
+        $this->sexo = $sexo; 
     }
     
 
     //Función de la interfaz IToJson
 
-    public function toJson() {
-        return json_encode([
-            "nombre" => $this->nombre,
-            "apellido" => $this->apellido,
-            "password" => $this->password,
-            "telefono" => $this->telefono,
-            "email" => $this->email,
-            "sexo" => $this->sexo
-        ], JSON_UNESCAPED_UNICODE);
-    }
+    public function toJson(): array{
+    return [
+        "id" => $this->id,
+        "nombre" => $this->nombre,
+        "apellidos" => $this->apellidos,
+        "telefono" => $this->telefono,
+        "email" => $this->email,
+        "fecha_nacimiento" => $this->fecha_nacimiento,
+        "sexo" => $this->sexo
+    ];
+}
 }

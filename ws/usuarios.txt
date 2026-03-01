@@ -1,3 +1,8 @@
 {"nombre":"Daniel","apellido":"Aguilar","password":"1234","telefono":888222333,"email":"drivesivila@gmail.com","sexo":"Helicóptero apache"}
 {"nombre":"Adrián","apellido":"Rives","password":"1111","telefono":666888999,"email":"adrian@example.com","sexo":"Masculino"}
 {"nombre":"Alejandro","apellido":"Brugarolas","password":"696969","telefono":555222666,"email":"brugui@campico.com","sexo":"Helicóptero apache"}
+{"nombre":"","apellido":"","password":"","telefono":0,"email":"","sexo":""}
+{"nombre":"Daniel","apellido":"Rives","password":"popeye","telefono":668775524,"email":"danielrives@daw.com","sexo":"M"}
+{"nombre":"Daniel","apellido":"Rives","password":"popeye","telefono":668778954,"email":"danielrives@daw.com","sexo":"M"}
+{"nombre":"Daniel","apellido":"Rives","password":"popeye","telefono":678542578,"email":"danielrives@daw.com","sexo":"M"}
+{"nombre":"Daniel","apellido":"Rives","password":"popeye","telefono":678542578,"email":"danielrives@daw.com","sexo":"M"}
